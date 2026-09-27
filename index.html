@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 27th Birthday! 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="flow-screen" class="screen active">
+
+  <div id="gift-stage">
+    <h1 class="flow-title">I have a suprise gift for you By!</h1>
+    <p class="flow-sub">Click the gift to open it!</p>
+    <div id="gift" class="gift floating" role="button" aria-label="Open your gift">
+      <div class="gift-box">
+        <div class="ribbon-vertical"></div>
+      </div>
+      <div class="gift-lid">
+        <div class="ribbon-horizontal"></div>
+        <div class="bow">
+          <span class="bow-loop left"></span>
+          <span class="bow-knot"></span>
+          <span class="bow-loop right"></span>
+        </div>
+      </div>
+      <div class="sparkle s1">✨</div>
+      <div class="sparkle s2">✨</div>
+    </div>
+  </div>
+
+  <div id="letter-stage" class="hidden">
+    <div class="letter">
+      <div class="letter-header">💌 A letter for you...</div>
+      <p class="letter-line">Hi Byyyyyy, before you enter, I have a few questions for you, sagutin mo maayos ha.</p>
+
+      <div id="question-card">
+        <h2 id="question-text"></h2>
+        <div id="choices"></div>
+      </div>
+
+      <div id="error-box" class="hidden">
+        <span class="error-emoji">⛔</span>
+        <p id="error-text"></p>
+        <button id="error-ok">Okay</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+</div>
+
+<div id="pop-overlay" class="hidden">
+  <div class="pop-backdrop"></div>
+  <div class="pop-steps">
+    <div class="pop-step" id="pop-popper">
+      <div class="pop-stage pop-emoji-stage">
+        <div class="pop-emoji">🎉</div>
+      </div>
+    </div>
+    <div class="pop-step" id="pop-cake">
+      <div class="pop-stage pop-emoji-stage">
+        <div class="pop-emoji">🎂</div>
+      </div>
+    </div>
+    <div class="pop-step" id="pop-balloon">
+      <div class="pop-stage pop-emoji-stage">
+        <div class="pop-emoji">🎈</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="main-screen" class="screen">
+  <div class="deco balloons">🎈</div>
+  <div class="deco confetti-fall" id="falling"></div>
+
+  <header class="hero">
+    <h1 class="hero-title">Happy 27th Birthday Jonalyn! 🎂</h1>
+    <p class="hero-intro">
+      Hello Jonalyn! or my Baby! HAHAHA. 
+      Thank you Lord for giving her another year of being 
+      wonderful, strong, and gorgeous. Twenty-seven years is your milestone, and those challenges 
+      through all of your journey is been a rocky road but you keep fighting and conquer.
+      So ngayong araw, para to sayo lahat kasi you very very very deserve it. Ginawa ko tong website just to know that I love you, and I appreciate you as you
+      do to me. Lahat ng sinabi ko nasa video naman, I always be here for you sa ginhawa't isip. Mwah 💖
+    </p>
+  </header>
+
+  <section class="video-section">
+    <h2 class="section-title">A Video Gift for You By!</h2>
+    <p class="section-desc">Syempre gumawa ako ng video para sayo kasi special ka, only for your eyes, and ears💗</p>
+    <div class="video-frame">
+      <video id="birthday-video" controls poster="">
+        <source src="VideoJonalyn.mp4" type="video/mp4">
+        Your browser does not support the video tag. 💔
+      </video>
+    </div>
+    <p class="video-caption">"Kahit magkalayo man tayo, mahal na mahal pa din kita hanggang dulo"</p>
+  </section>
+
+  <section class="gallery-section">
+    <h2 class="section-title">Gallery</h2>
+    <p class="section-desc">21 pictures with you! 💖</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <footer>
+    <p>Made by your Beloved Partner (JWPP) • Happy Birthday!</p>
+  </footer>
+</div>
+
+<div id="chibi-cecilion" class="chibi-crawler" title="Drag me!">
+  <img class="chibi-img" src="Chibi%20Cecilion.webp" alt="Chibi Cecilion" draggable="false">
+  <span class="chibi-name">Cecilion</span>
+</div>
+<div id="chibi-carmilla" class="chibi-crawler" title="Drag me!">
+  <img class="chibi-img" src="Chibi%20Carmilla.webp" alt="Chibi Carmilla" draggable="false">
+  <span class="chibi-name">Carmilla</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
