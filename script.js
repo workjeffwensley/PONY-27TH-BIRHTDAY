@@ -23,6 +23,20 @@ const questions = [
 
 let currentQ = 0;
 
+// Hide the loading screen once the logo image has loaded
+const loadingScreen = document.getElementById('loading-screen');
+if (loadingScreen) {
+  const hideLoading = () => loadingScreen.classList.add('hidden');
+  const loadingLogo = loadingScreen.querySelector('.loading-logo');
+  if (loadingLogo && !loadingLogo.complete) {
+    loadingLogo.addEventListener('load', hideLoading);
+    loadingLogo.addEventListener('error', hideLoading);
+  }
+  window.addEventListener('load', hideLoading);
+  // Fallback so it never gets stuck
+  setTimeout(hideLoading, 2500);
+}
+
 const gift = document.getElementById('gift');
 const giftStage = document.getElementById('gift-stage');
 const letterStage = document.getElementById('letter-stage');
